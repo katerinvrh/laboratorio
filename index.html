@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katherin Ramos | Profile</title>
+    <style>
+        /* 1. Reset y Fondo */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow: hidden;
+        }
+
+        /* 2. La Card Gigante */
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            padding: 50px;
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* 3. La Foto */
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* 4. El Nombre */
+        h1 {
+            color: white;
+            font-size: 3rem;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        p {
+            color: #e0e0e0;
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Reemplaza la URL de abajo por el link de tu foto o la ruta de tu archivo -->
+        <img src="./0.jpg" alt="Katherin Ramos" class="profile-img">
+        
+        <h1>Katherin Ramos</h1>
+        <p>Cedula: 30.700.234</p>
+        <p>5/10/2026 6:45pm</p>
+    </div>
+
+</body>
+</html>
